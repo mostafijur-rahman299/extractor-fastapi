@@ -1,0 +1,28 @@
+# FastAPI and ASGI server
+fastapi
+uvicorn[standard]
+
+# Data validation and settings
+pydantic
+email-validator
+
+# HTTP client for external API calls
+httpx
+
+# Environment variables
+python-dotenv
+
+# OCR and Image Processing
+pytesseract
+Pillow
+
+# Development and testing
+pytest
+pytest-asyncio
+requests
+
+pdfplumber
+spacy
+python-multipart
+
+pdf2image

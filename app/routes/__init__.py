@@ -1,0 +1,1 @@
+from .lc_extractor import router as lc_extractor_routes
